@@ -93,3 +93,63 @@ figcaption, .footer {
         font-size: 22px;
     }
 }
+
+/* Improved readability */
+
+body {
+    font-size: 25px;
+}
+
+.nav {
+    font-size: 25px;
+}
+
+.brand small {
+    font-size: 22px;
+}
+
+.lead,
+.section-intro p,
+.section .research-profiles p {
+    font-size: 26px;
+}
+
+.button, .inline {
+    font-size: 24px;
+}
+
+.eyebrow, .section-no {
+    font-size: 18px;
+}
+
+.muted,
+.contact-list .email-label {
+    font-size: 22px;
+}
+
+figcaption, .footer {
+    font-size: 20px;
+}
+
+.language-switch a.lang {
+    font-size: 21px;
+}
+
+@media (max-width: 520px) {
+    body {
+        font-size: 23px;
+    }
+
+    .nav {
+        font-size: 22px;
+    }
+
+    .brand small {
+        font-size: 19px;
+    }
+
+    .lead,
+    .section-intro p {
+        font-size: 24px;
+    }
+}
