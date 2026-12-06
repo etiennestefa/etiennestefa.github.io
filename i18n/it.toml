@@ -1,0 +1,76 @@
+[language]
+other = "Italiano"
+
+[description]
+other = "Sito accademico personale di Stefano Savino. Ricerca in informatica e teoria dei grafi."
+
+[tagline]
+other = "Sito accademico personale"
+
+[nav]
+other = "Navigazione"
+
+[home]
+other = "Home"
+
+[research]
+other = "Ricerca"
+
+[teaching]
+other = "Didattica"
+
+[about]
+other = "Informazioni"
+
+[contact]
+other = "Contatti"
+
+[eyebrow]
+other = "Informatica · Teoria dei grafi"
+
+[motto]
+other = "Research for Research’s Sake"
+
+[submotto]
+other = "La ricerca, per amore della conoscenza."
+
+[lead]
+other = "I miei interessi di ricerca riguardano l’informatica, con particolare attenzione ai problemi decisionali nella teoria dei grafi."
+
+[painting]
+other = "La Scuola di Atene — Raffaello"
+
+[caption]
+other = "Raffaello Sanzio · La Scuola di Atene (1509–1511)"
+
+[photo]
+other = "Fotografia: Wilfredor · Wikimedia Commons · CC0 1.0"
+
+[profiles]
+other = "Pubblicazioni e profili accademici."
+
+[materials]
+other = "Dispense, esercizi e altre risorse didattiche."
+
+[materialslink]
+other = "Materiale didattico su GitHub"
+
+[abouttitle]
+other = "Il nome etiennestefa"
+
+[abouttext]
+other = "<em>Étienne</em> è l’equivalente francese di Stefano; <em>Stefa</em> è una forma abbreviata del mio nome italiano. Le due forme dello stesso nome si incontrano in <em>etiennestefa</em>, la mia identità digitale."
+
+[top]
+other = "Torna in alto"
+
+[langlabel]
+other = "Lingua"
+
+[institutionalemail]
+other = "Email istituzionale"
+
+[personalemail]
+other = "Email personale"
+
+

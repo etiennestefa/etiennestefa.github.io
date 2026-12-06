@@ -1,0 +1,18 @@
+
+/* Research — the original SEIR emblem with its three Greek values. */
+.research-section > h2 {margin-bottom: 24px;}
+.research-layout {display:grid;grid-template-columns:.9fr 1.1fr;gap:36px;align-items:center;}
+.research-emblem {position:relative;width:min(100%,260px);margin:0 auto;}
+.research-emblem img {display:block;width:100%;height:auto;}
+.research-emblem span {position:absolute;transform:translate(-50%,-50%);font-family:var(--font);font-size:clamp(20px,2.4vw,27px);line-height:1;white-space:nowrap;}
+.research-emblem .ethos {left:50%;top:31.77%;color:var(--ink);}
+.research-emblem .sophia {left:30.17%;top:67.94%;color:var(--gold);}
+.research-emblem .philia {left:69.83%;top:67.94%;color:var(--sage);}
+.research-profiles p {font-size:20px;margin:0 0 15px;}
+.research-profiles ul {list-style:none;padding:0;margin:0;}
+.research-profiles li {border-top:1px solid var(--rule);}
+.research-profiles li:last-child {border-bottom:1px solid var(--rule);}
+.research-profiles a {display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px 0;font-size:23px;text-decoration:none;}
+.research-profiles a:hover {text-decoration:underline;}
+.research-profiles a span {color:var(--gold);}
+@media(max-width:620px){.research-layout {grid-template-columns:1fr;gap:24px;}.research-emblem{width:min(100%,230px);}.research-emblem span{font-size:24px;}}

@@ -1,0 +1,30 @@
+baseURL = "https://etiennestefa.github.io/"
+title = "Stefano Savino"
+defaultContentLanguage = "en"
+defaultContentLanguageInSubdir = false
+disableKinds = ["taxonomy", "term", "RSS", "section"]
+
+[params]
+email_institutional = "stefano dot savino at phd dot unict dot it"
+email_personal = "etiennestefa at gmail dot com"
+linkedin = "https://www.linkedin.com/in/stefano-s-0b5827194/"
+github = "https://github.com/etiennestefa"
+teaching = "https://github.com/etiennestefa/etiennestefa.github.io/tree/main/teaching"
+scholar = "https://scholar.google.com/citations?user=eAexBbQAAAAJ"
+dblp = "https://dblp.org/pid/444/9861"
+orcid = "https://orcid.org/0009-0004-6023-9045"
+
+[languages.en]
+languageCode = "en"
+languageName = "English"
+weight = 1
+
+[languages.it]
+languageCode = "it"
+languageName = "Italiano"
+weight = 2
+
+[languages.fr]
+languageCode = "fr"
+languageName = "Français"
+weight = 3

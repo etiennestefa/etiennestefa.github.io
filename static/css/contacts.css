@@ -1,0 +1,7 @@
+/* Contact section — original SEIR palette and typography. */
+.contact-list { list-style: none; margin: 0; padding: 0; }
+.contact-list li { border-top: 1px solid var(--rule); padding: 12px 0; }
+.contact-list li:last-child { border-bottom: 1px solid var(--rule); }
+.email-label { display: block; font-size: 15px; color: var(--sage); }
+.email-address { color: var(--ink); overflow-wrap: anywhere; }
+.contact-social { display: flex; gap: 24px; flex-wrap: wrap; padding-top: 12px; }

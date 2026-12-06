@@ -1,0 +1,76 @@
+[language]
+other = "English"
+
+[description]
+other = "Personal academic website of Stefano Savino. Research in computer science and graph theory."
+
+[tagline]
+other = "Personal academic website"
+
+[nav]
+other = "Navigation"
+
+[home]
+other = "Home"
+
+[research]
+other = "Research"
+
+[teaching]
+other = "Teaching"
+
+[about]
+other = "About"
+
+[contact]
+other = "Contact"
+
+[eyebrow]
+other = "Computer science · Graph theory"
+
+[motto]
+other = "Research for Research’s Sake"
+
+[submotto]
+other = "Research, for the love of knowledge."
+
+[lead]
+other = "My research interests lie in computer science, with a focus on decision problems in graph theory."
+
+[painting]
+other = "The School of Athens — Raphael"
+
+[caption]
+other = "Raphael · The School of Athens (1509–1511)"
+
+[photo]
+other = "Photograph: Wilfredor · Wikimedia Commons · CC0 1.0"
+
+[profiles]
+other = "Publications and academic profiles."
+
+[materials]
+other = "Lecture notes, exercises and other educational resources."
+
+[materialslink]
+other = "Teaching materials on GitHub"
+
+[abouttitle]
+other = "About etiennestefa"
+
+[abouttext]
+other = "<em>Étienne</em> is the French equivalent of Stefano; <em>Stefa</em> is a shortened form of my Italian first name. The two forms of the same name come together in <em>etiennestefa</em>, my online identity."
+
+[top]
+other = "Back to top"
+
+[langlabel]
+other = "Language"
+
+[institutionalemail]
+other = "Institutional email"
+
+[personalemail]
+other = "Personal email"
+
+
